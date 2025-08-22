@@ -1,0 +1,43 @@
+{
+    "summary": {
+        "filler_stats": {
+            "total_fillers": 0,
+            "fillers_per_100_words": 0.0,
+            "most_common_fillers": []
+        },
+        "disfluency_stats": {
+            "total_sentences": 1,
+            "fluent_sentences": 0,
+            "disfluent_sentences": 1,
+            "percent_fluent": 0.0
+        },
+        "speech_metrics": {
+            "total_duration_sec": 9.68,
+            "total_words": 4,
+            "words_per_minute": 24.79,
+            "total_sentences": 1,
+            "avg_sentence_length_words": 4.0,
+            "num_pauses": 1,
+            "avg_pause_duration_sec": 7.4,
+            "longest_pause_sec": 7.4,
+            "speaking_time_sec": 2.28,
+            "silence_time_sec": 7.4,
+            "speaking_ratio_percent": 23.55
+        },
+        "sentiment_stats": {
+            "sentiment_label": "NEGATIVE",
+            "sentiment_score": 0.887
+        }
+    },
+    "sentences": [
+        {
+            "text": "ind  \u0432\u043d\u0443\u0442\u0631fo  him  k",
+            "start": 0.0,
+            "end": 9.68,
+            "filler_count": 0,
+            "fillers_found": [],
+            "disfluency_label": "DISFLUENT",
+            "disfluency_score": 0.9995287656784058
+        }
+    ]
+}
