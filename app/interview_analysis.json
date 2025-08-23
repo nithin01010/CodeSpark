@@ -1,0 +1,43 @@
+{
+    "summary": {
+        "filler_stats": {
+            "total_fillers": 0,
+            "fillers_per_100_words": 0.0,
+            "most_common_fillers": []
+        },
+        "disfluency_stats": {
+            "total_sentences": 1,
+            "fluent_sentences": 1,
+            "disfluent_sentences": 0,
+            "percent_fluent": 100.0
+        },
+        "speech_metrics": {
+            "total_duration_sec": 6.48,
+            "total_words": 2,
+            "words_per_minute": 18.52,
+            "total_sentences": 1,
+            "avg_sentence_length_words": 2.0,
+            "num_pauses": 1,
+            "avg_pause_duration_sec": 3.68,
+            "longest_pause_sec": 3.68,
+            "speaking_time_sec": 2.8,
+            "silence_time_sec": 3.68,
+            "speaking_ratio_percent": 43.21
+        },
+        "sentiment_stats": {
+            "sentiment_label": "NEGATIVE",
+            "sentiment_score": 0.852
+        }
+    },
+    "sentences": [
+        {
+            "text": " en\u8bd7 \u05d3\u05d9ol\uadf8\ub77c",
+            "start": 2.3200000000000003,
+            "end": 8.8,
+            "filler_count": 0,
+            "fillers_found": [],
+            "disfluency_label": "FLUENT",
+            "disfluency_score": 0.999700665473938
+        }
+    ]
+}
